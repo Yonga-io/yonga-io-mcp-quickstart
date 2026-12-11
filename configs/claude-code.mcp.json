@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "yonga-ev-charging-turkey": {
+      "type": "http",
+      "url": "https://dash.yonga.io/mcp",
+      "headers": {
+        "Authorization": "Bearer ${YONGA_MCP_TOKEN}"
+      }
+    }
+  }
+}

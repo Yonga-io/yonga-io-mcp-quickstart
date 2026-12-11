@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "yonga-token",
+      "description": "Yonga API token (dash.yonga.io → API tokens)",
+      "password": true
+    }
+  ],
+  "servers": {
+    "yonga-ev-charging-turkey": {
+      "type": "http",
+      "url": "https://dash.yonga.io/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:yonga-token}"
+      }
+    }
+  }
+}

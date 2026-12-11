@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Markdown lint
+        uses: DavidAnson/markdownlint-cli2-action@v19
+        with:
+          globs: "**/*.md"
+
+      - name: Configs are valid JSON
+        run: for f in configs/*.json; do jq empty "$f" && echo "ok $f"; done
+
+      - name: Configs point at the Yonga MCP server
+        run: |
+          for f in configs/*.json; do
+            grep -q 'https://dash.yonga.io/mcp' "$f" || { echo "$f: missing MCP URL"; exit 1; }
+          done
+
+      - name: No prices in docs
+        run: |
+          if grep -rnE '(₺|TL/ay|[0-9]+ ?TL\b)' --include=*.md . ; then
+            echo "Link to https://yonga.io/platform/fiyatlandirma/ instead of quoting prices."; exit 1
+          fi
+
+      - name: Shellcheck
+        run: shellcheck scripts/*.sh
+
+      - name: verify.sh fails cleanly without a token
+        run: |
+          if YONGA_MCP_TOKEN= ./scripts/verify.sh; then echo "expected failure"; exit 1; fi

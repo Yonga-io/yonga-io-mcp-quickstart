@@ -1,0 +1,8 @@
+# Internal product doc, kept out of the public repo
+yonga-io-mcp-quickstart.md
+
+.env
+.env.*
+!.env.example
+.DS_Store
+node_modules/

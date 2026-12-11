@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "yonga-ev-charging-turkey": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://dash.yonga.io/mcp",
+        "--header",
+        "Authorization:${AUTH_HEADER}"
+      ],
+      "env": {
+        "AUTH_HEADER": "Bearer PASTE_YOUR_TOKEN_HERE"
+      }
+    }
+  }
+}
