@@ -5,12 +5,12 @@ Connect Claude Code, Claude Desktop, Cursor or VS Code to Turkey's EV charging d
 [Yonga.io](https://yonga.io) runs a hosted [Model Context Protocol](https://modelcontextprotocol.io) server at `https://dash.yonga.io/mcp`. It covers 16,000+ charging stations, 180+ charging networks, and Turkey's 81 provinces with their districts and neighbourhoods. This repo gives you copy-paste configs, example prompts, and a script that checks your setup.
 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=yonga-ev-charging-turkey&config=eyJ1cmwiOiJodHRwczovL2Rhc2gueW9uZ2EuaW8vbWNwIiwiaGVhZGVycyI6eyJBdXRob3JpemF0aW9uIjoiQmVhcmVyICR7ZW52OllPTkdBX01DUF9UT0tFTn0ifX0%3D)
-[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Yonga_MCP-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=yonga-ev-charging-turkey&inputs=%5B%7B%22type%22%3A%22promptString%22%2C%22id%22%3A%22yonga-token%22%2C%22description%22%3A%22Yonga%20API%20token%20%28dash.yonga.io%20%E2%86%92%20API%20tokens%29%22%2C%22password%22%3Atrue%7D%5D&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fdash.yonga.io%2Fmcp%22%2C%22headers%22%3A%7B%22Authorization%22%3A%22Bearer%20%24%7Binput%3Ayonga-token%7D%22%7D%7D)
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Yonga_MCP-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=yonga-ev-charging-turkey&inputs=%5B%7B%22type%22%3A%22promptString%22%2C%22id%22%3A%22yonga-token%22%2C%22description%22%3A%22Yonga%20API%20token%20%28dash.yonga.io%20%E2%86%92%20API%20Anahtarlar%C4%B1m%29%22%2C%22password%22%3Atrue%7D%5D&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fdash.yonga.io%2Fmcp%22%2C%22headers%22%3A%7B%22Authorization%22%3A%22Bearer%20%24%7Binput%3Ayonga-token%7D%22%7D%7D)
 
 ## 1. Get access
 
 1. Create a free account at [dash.yonga.io/register](https://dash.yonga.io/register?utm_source=github&utm_medium=oss&utm_campaign=yonga-io-mcp-quickstart) and confirm your email.
-2. Sign in at [dash.yonga.io](https://dash.yonga.io). On the home page, under **API tokens**, create a token and copy it. It is shown once.
+2. Sign in at [dash.yonga.io](https://dash.yonga.io). On the home page, under **API Anahtarlarım** (your API keys, [dash.yonga.io/#api-anahtarlari](https://dash.yonga.io/#api-anahtarlari)), create a token and copy it. It is shown once. The same token works for the MCP server and the REST API.
 3. Put it in an environment variable:
 
    ```sh

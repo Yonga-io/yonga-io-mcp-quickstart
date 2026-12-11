@@ -3,7 +3,7 @@
     {
       "type": "promptString",
       "id": "yonga-token",
-      "description": "Yonga API token (dash.yonga.io → API tokens)",
+      "description": "Yonga API token (dash.yonga.io → API Anahtarlarım)",
       "password": true
     }
   ],

@@ -9,7 +9,7 @@ Register at [dash.yonga.io/register](https://dash.yonga.io/register?utm_source=g
 ## 2. Create a token
 
 1. Sign in at [dash.yonga.io](https://dash.yonga.io).
-2. On the home page, under **API tokens**, give the token a name (for example `laptop-claude-code`) and create it.
+2. On the home page, under **API Anahtarlarım** (your API keys, [dash.yonga.io/#api-anahtarlari](https://dash.yonga.io/#api-anahtarlari)), give the token a name (for example `laptop-claude-code`) and create it.
 3. Copy the token right away. It is shown only once. If you lose it, delete it and create a new one.
 
 One token works for both the MCP server and the [REST API](https://yonga.io/docs/). Every token on your account shares the same quota and rate limits.
