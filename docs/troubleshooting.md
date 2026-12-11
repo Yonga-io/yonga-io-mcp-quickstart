@@ -15,7 +15,7 @@ Errors come back in the same envelope on MCP and REST:
 ```
 
 - **No token sent.** Your client did not expand the variable. Check `echo $YONGA_MCP_TOKEN` in the shell that starts the client. GUI apps started from the Dock or Start menu often do not see shell variables. Start them from a terminal, or use the client's own input or secret storage.
-- **Token refused.** The response header `WWW-Authenticate` contains `error="invalid_token"`. The token was deleted, mistyped, or is missing the `Bearer ` prefix. Create a new one on [dash.yonga.io](https://dash.yonga.io).
+- **Token refused.** The response header `WWW-Authenticate` contains `error="invalid_token"`. The token was deleted, mistyped, or the word `Bearer` and the space after it are missing. Create a new one on [dash.yonga.io](https://dash.yonga.io).
 - **Don't keep retrying a bad token.** More than 20 refused tokens a minute (or 60 an hour) from one address gets `429` until the window passes.
 
 ## 403 ForbiddenError: no MCP access on the account
