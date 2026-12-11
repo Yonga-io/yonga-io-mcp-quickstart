@@ -4,7 +4,7 @@ You need a Yonga account and a bearer token. There is no way to create an accoun
 
 ## 1. Create an account
 
-Register at [dash.yonga.io/register](https://dash.yonga.io/register?utm_source=github&utm_medium=oss&utm_campaign=yonga-mcp-quickstart), then click the link in the confirmation email. The free plan includes MCP access.
+Register at [dash.yonga.io/register](https://dash.yonga.io/register?utm_source=github&utm_medium=oss&utm_campaign=yonga-io-mcp-quickstart), then click the link in the confirmation email. The free plan includes MCP access.
 
 ## 2. Create a token
 

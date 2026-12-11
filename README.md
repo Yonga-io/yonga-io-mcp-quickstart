@@ -9,7 +9,7 @@ Connect Claude Code, Claude Desktop, Cursor or VS Code to Turkey's EV charging d
 
 ## 1. Get access
 
-1. Create a free account at [dash.yonga.io/register](https://dash.yonga.io/register?utm_source=github&utm_medium=oss&utm_campaign=yonga-mcp-quickstart) and confirm your email.
+1. Create a free account at [dash.yonga.io/register](https://dash.yonga.io/register?utm_source=github&utm_medium=oss&utm_campaign=yonga-io-mcp-quickstart) and confirm your email.
 2. Sign in at [dash.yonga.io](https://dash.yonga.io). On the home page, under **API tokens**, create a token and copy it. It is shown once.
 3. Put it in an environment variable:
 

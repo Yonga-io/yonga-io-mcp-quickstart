@@ -12,7 +12,7 @@ set -u
 
 MCP_URL="${YONGA_MCP_URL:-https://dash.yonga.io/mcp}"
 API_URL="${MCP_URL%/mcp}/api"
-REGISTER_URL="https://dash.yonga.io/register?utm_source=github&utm_medium=oss&utm_campaign=yonga-mcp-quickstart"
+REGISTER_URL="https://dash.yonga.io/register?utm_source=github&utm_medium=oss&utm_campaign=yonga-io-mcp-quickstart"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
@@ -76,7 +76,7 @@ explain() {
   esac
 }
 
-code=$(mcp '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"yonga-mcp-quickstart-verify","version":"1.0.0"}}}') \
+code=$(mcp '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"yonga-io-mcp-quickstart-verify","version":"1.0.0"}}}') \
   || fail "Could not reach $MCP_URL"
 [ "$code" = "200" ] || explain "$code"
 if [ $have_jq = 1 ]; then
