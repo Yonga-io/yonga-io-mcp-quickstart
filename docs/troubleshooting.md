@@ -26,7 +26,7 @@ The token is valid, but the account lacks the `access mcp` permission. Every pla
 
 Slugs are Turkish-normalised: `esarj`, not `eşarj`; `cankaya`, not `çankaya`. Don't guess. Resolve the slug first:
 
-- Networks: `list_networks(search_term="nova")` finds `neva-sarj`.
+- Networks: `list_networks(search_term="neva")` finds `neva-sarj` (search by the part of the name you are sure of; `nova` will not find it).
 - Places: `geo(search="kadi")` or `geo(path="istanbul", include="children")`.
 
 ## 422 ValidationError: a parameter is wrong
